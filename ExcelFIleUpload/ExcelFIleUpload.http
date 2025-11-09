@@ -1,0 +1,6 @@
+@ExcelFIleUpload_HostAddress = http://localhost:5047
+
+GET {{ExcelFIleUpload_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
